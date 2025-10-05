@@ -1,0 +1,37 @@
+.login-form {
+     padding: 80px 16px 16px;
+     
+ }
+ 
+ .login-form__error {
+     text-align: center;
+     margin: 8px;
+ }
+ 
+ .login-form__field {
+     text-align: center;
+ }
+ 
+ .login-form__submit {
+     display: block;
+     width: 120px;
+     margin: 16px auto;
+     padding: 8px 0;
+     border: 1px solid #9b9b9b;
+     border-radius: 10px;
+     font-size: 1rem;
+     color: #000000;
+     background-color: #a4f7ff;
+     text-align: center;
+     box-shadow: 0px 5px 5px;
+ }
+/* .login-form__submit:hover{
+     width: 150px;
+     height: 50px;
+} */
+
+
+.login-form__submit:hover{
+     transform: translateY(5px);
+     box-shadow: none;
+}
